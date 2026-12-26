@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ECORP Network | Sistemas de PDV personalizados</title>
+<meta name="description" content="Sistemas de ponto de venda sob medida para o seu comércio. Caixa, estoque e relatórios com operação offline e sem mensalidade.">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header id="inicio"><div class="wrap bar">
+<a class="brand" href="#inicio"><span></span>ECORP<b>NETWORK</b></a>
+<nav id="nav"><a href="#inicio">Início</a><a href="#solucoes">Soluções</a><a href="#processo">Como funciona</a><a href="#duvidas">Dúvidas</a></nav>
+<a class="outline" href="#contato">Fale conosco <i>↗</i></a>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu">☰</button>
+</div></header>
+<main>
+<section class="hero wrap">
+<div class="photo"><img src="pdv.png" alt="Ilustração de um terminal de PDV com painel de vendas e leitor de cartões"></div>
+<div class="copy">
+<small>Sistemas de PDV personalizados</small>
+<h1>Seu negócio.<br><em>Seu sistema.</em></h1>
+<p>Um ponto de venda feito para a rotina da sua empresa. Controle vendas, caixa e estoque em um só lugar.</p>
+<div class="actions"><a class="gold" href="#contato">Solicitar orçamento <i>↗</i></a><button id="demo"><span>▷</span> Ver demonstração</button></div>
+</div></section>
+<div class="benefits"><div class="wrap">
+<div><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><path d="M20 11h-6a2.5 2.5 0 000 5h4a2.5 2.5 0 010 5h-6m4-13v3m0 10v3"/></svg>Sem mensalidade</div>
+<div><svg viewBox="0 0 32 32"><path d="M3 3l26 26M2 12q2-2 6-4m5-1q10-2 17 5M7 17q3-3 6-3m6 0q4 1 6 3M12 22q4-4 8 0"/><circle cx="16" cy="26" r="1"/></svg>Funciona offline</div>
+<div><svg viewBox="0 0 32 32"><path d="M3 7h7m6 0h13M3 16h16m6 0h4M3 25h5m6 0h15"/><circle cx="13" cy="7" r="3"/><circle cx="22" cy="16" r="3"/><circle cx="11" cy="25" r="3"/></svg>100% personalizado</div>
+<div><svg viewBox="0 0 32 32"><path d="M16 2l12 5v8q0 9-12 15Q4 24 4 15V7zM10 15l4 4 8-8"/></svg>Dados no seu computador</div>
+</div></div>
+<section class="wrap block" id="solucoes">
+<small>Soluções</small><h2>O que seu PDV <em>precisa fazer?</em></h2>
+<div class="tabs" aria-label="Recursos do sistema"><button aria-pressed="true">Vendas e caixa</button><button aria-pressed="false">Estoque</button><button aria-pressed="false">Relatórios</button></div>
+<div class="panel" aria-live="polite"><div><h3></h3><p></p></div><div id="sample"></div></div>
+</section>
+<section id="processo" class="wrap block"><small>Como funciona</small><h2>Da primeira conversa <em>ao balcão.</em></h2>
+<div class="steps"><article>01<h3>Entendemos sua rotina</h3><p>Você mostra como atende, vende e fecha o caixa. Juntos definimos o que precisa mudar.</p></article><article>02<h3>Desenvolvemos o PDV</h3><p>Com o orçamento aprovado, criamos as telas e os controles definidos para sua loja.</p></article><article>03<h3>Acompanhamos o uso</h3><p>Acompanhamos o uso no seu balcão, tiramos dúvidas e oferecemos atendimento rápido sempre que você precisar.</p></article></div>
+</section>
+<section class="wrap block" id="duvidas"><small>Dúvidas frequentes</small><h2>Antes de <em>começar.</em></h2>
+<details><summary>Quanto custa um sistema personalizado?</summary><p>O valor depende dos recursos de cada estabelecimento. O orçamento é por loja, sem mensalidade.</p></details>
+<details><summary>Preciso de internet para vender?</summary><p>O PDV funciona offline e guarda os dados no computador da loja.</p></details>
+<details><summary>Posso aproveitar meus cadastros atuais?</summary><p>Sim. A importação de cadastros é gratuita. Avaliamos o formato dos seus arquivos na primeira conversa.</p></details>
+<details><summary>Vocês atendem fora de São Paulo?</summary><p>Sim. O atendimento é presencial na capital paulista e remoto nas demais cidades.</p></details>
+</section>
+<section id="contato" class="block wrap"><small>Contato</small><h2>Vamos criar <em>seu PDV?</em></h2><p>Conte pelo Instagram qual é o seu comércio e o que você quer melhorar na rotina da loja.</p><a class="gold" href="https://ig.me/m/ecorpnetwork" target="_blank" rel="noopener">Conversar no Instagram <i>↗</i></a></section>
+</main>
+<footer class="wrap">© ECORP NETWORK <a href="#inicio">Voltar ao topo ↑</a></footer>
+<dialog aria-labelledby="title">
+  <button id="close" aria-label="Fechar">×</button>
+  <small>Simulação de PDV</small>
+  <div class="tabs demo-tabs" role="group" aria-label="Demonstração">
+    <button id="salesTab" aria-pressed="true" aria-controls="sales">Vendas</button>
+    <button id="stockTab" aria-pressed="false" aria-controls="stock">Estoque</button>
+  </div>
+  <h3 id="title">Caixa da cafeteria</h3>
+  <div id="sales">
+    <p id="hint">Selecione os itens de uma venda fictícia.</p>
+    <div id="items"></div>
+    <p id="total" aria-live="polite"></p>
+    <button id="finish" class="gold">Finalizar venda</button>
+  </div>
+  <div id="stock" hidden>
+    <p>Confira o saldo após cada venda ou reponha cinco unidades de um produto.</p>
+    <div id="balances"></div>
+    <p id="movement" role="status"></p>
+  </div>
+</dialog>
+</body></html>
